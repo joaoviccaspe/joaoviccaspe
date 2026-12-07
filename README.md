@@ -4,7 +4,7 @@
 
 Me chamo João Victor Castilho Pestana, tenho 25 anos e sou natural de Caraguatatuba, litoral norte de São Paulo. Sou formado em Gestão de Recursos Humanos e Técnico em Segurança do Trabalho, experiências que contribuíram para desenvolver minha visão sobre negócios, processos e indicadores. Atualmente, curso o 4º semestre de Engenharia Civil e também uma pós-graduação em Análise de Dados pela Anhanguera.
 
-Meu interesse por **Data Analytics** começou de forma muito prática. Enquanto atuava como Técnico Administrativo em uma empresa prestadora de serviços para a Petrobras, identifiquei uma necessidade da gerência de visualizar melhor os dados e indicadores do setor. Mesmo sendo iniciante, desenvolvi um dashboard em Power BI que teve uma recepção tão positiva que passei a ser conhecido no setor de SMS (Segurança, Meio Ambiente e Saúde) como o **"Menino do BI"**, tornando-me uma referência local para esse tipo de solução.
+Meu interesse por **Data Analytics** começou de forma muito prática. Enquanto atuava como Técnico Administrativo em uma empresa prestadora de serviços para a Petrobras, identifiquei uma necessidade da gerência de visualizar melhor os dados e indicadores do setor. Mesmo sendo iniciante, desenvolvi um dashboard em Power BI que teve uma recepção tão positiva que passei a ser conhecido no setor de SMS (Segurança, Meio Ambiente e Saúde) como o **"Menino do BI"**.
 
 Foi ali que entendi algo que continuo levando para os meus projetos: **tecnologia gera valor quando é aplicada de forma criativa e inteligente para resolver problemas reais**. A partir dessa experiência, ampliei meu interesse para **Automação & RPA**, buscando eliminar tarefas manuais e repetitivas e tornar processos mais eficientes.
 
